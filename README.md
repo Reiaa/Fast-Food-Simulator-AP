@@ -14,6 +14,6 @@ This is the Fast Food Simulator Archipelago Randomizer
 4. In game, you can type the IP and slot name. Press F5 or click the close button to close the window.
 
 
-#Disclaimer
+## Disclaimer
 
 I used Supermarket Simulator's APworld as a base to build this mod. This is still a WIP so expect bugs, very unstable.
