@@ -16,4 +16,4 @@ This is the Fast Food Simulator Archipelago Randomizer
 
 ## Disclaimer
 
-I used Supermarket Simulator's APworld as a base to build this mod. This is still a WIP so expect bugs, very unstable.
+I used Supermarket Simulator's APworld as a base to build this mod. This is still a WIP so expect bugs.
