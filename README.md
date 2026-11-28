@@ -6,7 +6,7 @@ This is the Fast Food Simulator Archipelago Randomizer
 
 1. Download zDEV-UE4SS_v4.0.0.zip from https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0 and follow the installation instructions.
 
-2. Copy this `FastFoodSimulatorAP` folder into `ue4ss/Mods/`.
+2. Extract `FastFoodSimulatorAP` into `ue4ss/Mods/`.
 3. In `ue4ss/Mods/mods.txt`, keep one enabled entry:
 
    `FastFoodSimulatorAP : 1`
