@@ -1,0 +1,1 @@
+GiveRewards=true	PreId=5:PostId=5
